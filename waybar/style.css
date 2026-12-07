@@ -9,7 +9,7 @@
 
 #waybar {
   /* Linear gradients are used because it makes less harsh rounded border radius, gtk bug :p */
-  background-image: linear-gradient(to bottom, #141216 100%);
+  background-color:#141216;
   border-radius: 14px;
   padding: 0px;
   border-style: none;
@@ -25,7 +25,7 @@
 #tray,
 #workspaces,
 #pulseaudio {
-  background-image: linear-gradient(to bottom, #27232b 100%);
+  background-image: linear-gradient(to bottom,#27232b 0%, #27232b 100%);
 
   margin: 6px;
   margin-right: 0px;
@@ -42,7 +42,7 @@
 }
 
 #pulseaudio:hover {
-  background-image: linear-gradient(to bottom, #ac82e9 100%);
+  background-color:#ac82e9;
   color: #141216;
   transition-duration: 120ms;
 }
@@ -52,7 +52,7 @@
   transition-duration: 120ms;
 }
 #custom-applauncher:hover {
-  background-image: linear-gradient(to bottom, #ac82e9 100%);
+  background-color:#ac82e9;
   color: #141216;
   transition-duration: 120ms;
 }
@@ -64,14 +64,13 @@
   padding: 4px;
 }
 #tray menu menuitem {
-  background-image: linear-gradient(to bottom, #27232b 100%);
-
+  background-color:#27232b; 
   margin: 3px;
   color: #ac82e9;
   
 }
 #tray menu menuitem:hover {
-  background-image: linear-gradient(to bottom, #27232b 100%);
+  background-color:#ac82e9;
   color: #ac82e9;
   font-weight: bold;
 }
@@ -102,7 +101,7 @@
   color: #fcb167;
 }
 #language{
- background-image: linear-gradient(to bottom, #27232b 100%);
+ background-color:#27232b; 
 
   margin: 6px;
   margin-right: 0px;
